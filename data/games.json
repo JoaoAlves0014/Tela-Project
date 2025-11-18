@@ -1,0 +1,19 @@
+{
+  "em-alta": [
+    {"id":1,"title":"Cyber Odyssey","genre":"Ação","price":"R$79,90","desc":"Aventura épica futurista.","cover":"https://picsum.photos/seed/cyber1/600/340"},
+    {"id":2,"title":"Forest Whisper","genre":"Indie","price":"R$24,90","desc":"Relaxante e atmosférico.","cover":"https://picsum.photos/seed/forest1/600/340"},
+    {"id":3,"title":"Rally Masters","genre":"Corrida","price":"R$39,90","desc":"Velocidade e drift.","cover":"https://picsum.photos/seed/rally1/600/340"},
+    {"id":4,"title":"Spycraft VR","genre":"Simulação","price":"R$59,90","desc":"Espionagem tática em VR.","cover":"https://picsum.photos/seed/spy1/600/340"},
+    {"id":5,"title":"Dungeon Forge","genre":"RPG","price":"R$49,90","desc":"Construa e lute.","cover":"https://picsum.photos/seed/dungeon1/600/340"}
+  ],
+  "novidades": [
+    {"id":6,"title":"Neon Outrun","genre":"Arcade","price":"R$29,90","desc":"Corrida ao som de synthwave.","cover":"https://picsum.photos/seed/neon1/600/340"},
+    {"id":7,"title":"Skyline Heist","genre":"Ação","price":"R$69,90","desc":"Roube o impossível.","cover":"https://picsum.photos/seed/sky1/600/340"},
+    {"id":8,"title":"Crystal Tides","genre":"Estratégia","price":"R$34,90","desc":"Domine as marés.","cover":"https://picsum.photos/seed/crystal1/600/340"}
+  ],
+  "recomendados": [
+    {"id":9,"title":"Atlas Survivors","genre":"Sobrevivência","price":"R$44,90","desc":"Pulse a resistência.","cover":"https://picsum.photos/seed/atlas1/600/340"},
+    {"id":10,"title":"Puzzle Garden","genre":"Quebra-cabeça","price":"Grátis","desc":"Relaxe e resolva.","cover":"https://picsum.photos/seed/puzzle1/600/340"},
+    {"id":11,"title":"Galactic Frontier","genre":"Sci-Fi","price":"R$89,90","desc":"Explore sistemas distantes.","cover":"https://picsum.photos/seed/galaxy1/600/340"}
+  ]
+}
